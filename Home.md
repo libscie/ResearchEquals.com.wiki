@@ -115,3 +115,15 @@ Candidate for deletion - unclear what function it fulfills (but deletion needs t
 ### `prettier-plugin-tailwindcss`
 ### `pretty-quick`
 
+# Deployment
+
+We maintain a staged deployment process for quality assurance. Production 
+
+## Production
+
+ResearchEquals is deployed on a continuous basis using [Flightcontrol](https://flightcontrol.dev/).
+
+## Testing
+
+
+
