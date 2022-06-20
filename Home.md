@@ -52,7 +52,14 @@ Used to send CrossRef XML data in a PUT request.
 ### `concurrently`
 ### `dagre`
 ### `eslint`
+
+Used to lint code. 
+
+Candidate for moving to `devDependencies`.
 ### `filesize`
+
+Used to render readable filesizes in the interface.
+
 ### `form-data`
 ### `formik`
 ### `husky`
@@ -82,7 +89,10 @@ Used to run periodic jobs.
 Before being acquired, we ran this through Quirrel.dev itself - now we host our own instance over at Railway.
 
 ### `react`
-### `react-cookie-consent`
+### [`react-cookie-consent`](https://github.com/Mastermindzh/react-cookie-consent)
+
+Used to deal with consent for optional cookies.
+
 ### `react-dom`
 ### `react-flow-renderer`
 ### `react-helmet`
@@ -101,6 +111,17 @@ Candidate for deletion - unclear what function it fulfills (but deletion needs t
 ### `remark-gfm`
 ### `remark-math`
 ### `stripe`
+
+Used for payment integrations.
+
+Cannot be tested with automated deployments, because this needs Stripe webhooks to be active. Because Heroku deployment apps have a priori not known URLs, we do not have a priori accepted webhooks.
+
+To run a test webhook locally you need to run (install [stripe-cli](https://stripe.com/docs/stripe-cli) first):
+
+```
+stripe listen --forward-to localhost:3000/api/stripe_webhook
+```
+
 ### `tailwindcss`
 ### `typescript`
 ### `xml-js`
