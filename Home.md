@@ -146,5 +146,14 @@ ResearchEquals is deployed on a continuous basis using [Flightcontrol](https://f
 
 ## Testing
 
+# Routes
+
+There are a bunch of paths in the application. Here we provide an easy to navigate overview.
+
+## `/api`
+
+## `/modules/[suffix]`
+
+## `/[handle]`
 
 
