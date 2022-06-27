@@ -156,4 +156,36 @@ There are a bunch of paths in the application. Here we provide an easy to naviga
 
 ## `/[handle]`
 
+## Dependency upgrades
 
+Upgrades are important to maintain an up-to-date codebase. This helps us:
+
+- Fix known security issues
+- Introduce improvements as we're downstream from a lot of code
+- Reduce risk by continuously checking upgrades
+
+Please verify the following checklists if you're upgrading a dependency as provided by `dependabot`.
+
+### Major
+
+- [ ] Do the release notes indicate relevant breaking changes?
+- [ ] Does the Heroku deploy complete?
+- [ ] Does the functionality the dependency provides still function as expected?
+- Anything off?
+
+### Minor
+
+- [ ] Do the release notes indicate relevant breaking changes?
+- [ ] Does the Heroku deploy complete?
+- [ ] Does the functionality the dependency provides still function as expected?
+- Anything off?
+
+This also checks for breaking changes as not everybody follows [SemVer](https://semver.org/) correctly, where only major versions can have breaking changes.
+
+### Patch
+
+- [ ] Does the dependabot compatibility score provide reason for concern?
+![Screenshot 2022-06-27 at 22 29 26](https://user-images.githubusercontent.com/2946344/176030435-bc70ce9a-cfc6-4869-8373-bc23ec83c283.png)
+- [ ] Does the Heroku deploy complete?
+- [ ] Does the functionality the dependency provides still function as expected?
+- Anything off?
