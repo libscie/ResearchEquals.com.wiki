@@ -34,6 +34,7 @@ Used to send CrossRef XML data in a PUT request.
 Used to lint code. 
 
 Candidate for moving to `devDependencies`.
+
 ### `filesize`
 
 Used to render readable filesizes in the interface.
@@ -42,11 +43,16 @@ Used to render readable filesizes in the interface.
 ### `formik`
 ### `husky`
 
+Helps run pre-commit and pre-push hooks.
+
 This is a candidate for moving to devDependencies potentially.
 
 ### `markdown-it`
 ### `moment`
 ### `passport-orcid`
+
+Used to connect accounts to ORCID.
+
 ### `pdfjs-dist`
 
 Needed for `@react-pdf-viewer/core` to function.
@@ -59,12 +65,17 @@ When upgrading, please ensure the hardcoded links to `pdfjs-dist` are update acc
 
 ### `postcss`
 ### `postmark`
+
+Used to send transactional and broadcast emails using [Postmark](https://postmarkapp.com/).
+
 ### `prisma`
+
+
 ### `quirrel`
 
 Used to run periodic jobs.
 
-Before being acquired, we ran this through Quirrel.dev itself - now we host our own instance over at Railway.
+Before being acquired, we ran this through Quirrel.dev itself - now we host our own instance over at Railway based on [our own fork](https://github.com/libscie/quirrel).
 
 ### `react`
 ### [`react-cookie-consent`](https://github.com/Mastermindzh/react-cookie-consent)
@@ -85,6 +96,9 @@ Candidate for deletion - unclear what function it fulfills (but deletion needs t
 ### `react-tooltip`
 ### `react-xarrows`
 ### `recharts`
+
+Used to create charts for the `/stats` page.
+
 ### `rehype-katex`
 ### `remark-gfm`
 ### `remark-math`
