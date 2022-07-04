@@ -99,6 +99,18 @@ Candidate for deletion - unclear what function it fulfills (but deletion needs t
 
 Used to create charts for the `/stats` page.
 
+### [`recoil`](https://recoiljs.org/)
+
+Used to manage state in the app. 
+
+If you're looking to learn how `recoil` works, [check out this free course](https://learnrecoil.com/).
+
+### [`recoil-persist`](https://www.npmjs.com/package/recoil-persist)
+
+Effect used to store recoil state in `localStorage`. 
+
+Candidate for deletion if we implement in our own project. Used primarily for convenience's sake.
+
 ### `rehype-katex`
 ### `remark-gfm`
 ### `remark-math`
