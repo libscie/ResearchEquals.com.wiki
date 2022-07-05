@@ -71,3 +71,9 @@ This also checks for breaking changes as not everybody follows [SemVer](https://
 - [ ] Does the Heroku deploy complete?
 - [ ] Does the functionality the dependency provides still function as expected?
 - Anything off?
+
+## Quirks
+
+As with any piece of software, there are quirks that are important to know but difficult to discover/observe. Below an enumeration of quirks that we have noticed while creating and maintaining this repository:
+
+- Automated deployments on Heroku **will** send emails with broken links (e.g., verification of account email). This is a result of Heroku deployment apps having a priori not known URLs
