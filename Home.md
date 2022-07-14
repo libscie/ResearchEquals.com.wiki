@@ -18,24 +18,44 @@ Please note the following quirks while using codespaces:
 
 If any questions come up, feel free to discuss this in the Discord channel. Nothing is set in stone, a lot of things have their reasons (see [Chesterton's fence](https://fs.blog/chestertons-fence/)), and things change. So if the spending limit needs to be updated, timeouts need to be adjusted, raise it and we can revisit the thing. 
 
-# Deployment
+# Quality assurance
 
-We maintain a staged deployment process for quality assurance. Production 
+## Deployment
 
-## Production
+We maintain a staged deployment process for quality assurance. You can find a diagram below showcasing the main structure, and more details in each section below (testing - staging - production).
 
-ResearchEquals is deployed on a continuous basis using [Flightcontrol](https://flightcontrol.dev/).
+### Testing
 
-## Testing
+Test deployments are automated with Heroku, and available for **each** pull request. 
+
+Please note  all test apps use the same `postgres` database - which means that a maximum of 22 test apps will function (the maximum default connections to a `postgres` database).
+
+Auto deployments self-destruct after 48 hours and need to be reactivated by a maintainer if necessary. This is the case because each auto-deployment accrues costs.
+
+### Staging
+
+The `staging` branch is automatically deployed to Heroku. Sometimes we may not want to deploy immediately to the production branch and test a set of changes here first. 
+
+An example scenario is when we want to do user testing in a safe environment. This is on an ad hoc basis.
+
+### Production
+
+The production branch is the `main` branch.
+
+ResearchEquals is deployed on a continuous basis using [Flightcontrol](https://flightcontrol.dev/). This is managed in the `/flightcontrol.json` file (root directory).
+
+There is also an automated deploy of the `main` branch on Heroku to ensure deployment issues are not a result of either Heroku or Flightcontrol.
 
 # Routes
 
-There are a bunch of paths in the application. Here we provide an easy to navigate overview.
+There are a bunch of paths in the application. Here we provide an easy to navigate overview. Here we also document any quirks we notice.
+
+## `/`
 
 ## `/api`
 
 ## `/modules/[suffix]`
-
+    
 ## `/[handle]`
 
 ## Dependency upgrades
@@ -47,6 +67,10 @@ Upgrades are important to maintain an up-to-date codebase. This helps us:
 - Reduce risk by continuously checking upgrades
 
 Please verify the following checklists if you're upgrading a dependency as provided by `dependabot`.
+
+Note that `dependabot` starts rebasing PRs after another upgrade has been merged. It's not the end of the world if you merge while it's doing that, but it is preferred you let the rebase finish. If it's ongoing you'll see the following at the original comment of the pull request:
+
+> ⚠️ Dependabot is rebasing this PR ⚠️
 
 ### Major
 
