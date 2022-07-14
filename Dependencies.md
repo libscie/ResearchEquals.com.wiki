@@ -1,6 +1,6 @@
 You can find the latest on dependencies involved in this project below. We separate this just like the [`package.json`](https://github.com/libscie/ResearchEquals.com/blob/main/package.json), based on main dependencies and developer dependencies (`devDependencies`). 
 
-Dependency upgrades are managed using `dependabot`, so pull requests will come in on a regular basis. Use the lists below as a starting point if something doesn't make sense 😊 If you're looking to do an upgrade, please check the [`Dependency upgrades` page]()
+Dependency upgrades are managed using `dependabot`, so pull requests will come in on a regular basis. Use the lists below as a starting point if something doesn't make sense 😊 If you're looking to do an upgrade, please check the [`Dependency upgrades` page]().
 
 🟥 🚧 _This list is a work in progress at the moment_
 
@@ -125,6 +125,16 @@ To run a test webhook locally you need to run (install [stripe-cli](https://stri
 ```
 stripe listen --forward-to localhost:3000/api/stripe_webhook
 ```
+
+If you want to test this, you can use the following test creditcard
+
+```
+CC Nr: 4242 4242 4242
+Expiration date: 10/30
+CVC: 000
+```
+
+See also the [Stripe docs](https://stripe.com/docs/testing#testing-interactively).
 
 ### `tailwindcss`
 ### `typescript`
