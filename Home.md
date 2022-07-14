@@ -24,6 +24,8 @@ If any questions come up, feel free to discuss this in the Discord channel. Noth
 
 We maintain a staged deployment process for quality assurance. You can find a diagram below showcasing the main structure, and more details in each section below (testing - staging - production).
 
+![Untitled drawio (1)](https://user-images.githubusercontent.com/2946344/178957412-7db19de0-1abf-4012-a1c3-4e87a9cc76ea.png)
+
 ### Testing
 
 Test deployments are automated with Heroku, and available for **each** pull request. 
