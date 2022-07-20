@@ -28,6 +28,11 @@ Used to send CrossRef XML data in a PUT request.
 
 ### `blitz`
 ### `concurrently`
+
+Used to run multiple processes during development.
+
+Candidate for moving to `devDependencies`.
+
 ### `dagre`
 ### `eslint`
 
