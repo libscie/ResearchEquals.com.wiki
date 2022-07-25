@@ -80,6 +80,23 @@ Used to send transactional and broadcast emails using [Postmark](https://postmar
 
 Used to run periodic jobs.
 
+To add new periodic jobs, please see the documentation. Best way is to add a custom API route to test the query in first. For example:
+
+```js
+import { BlitzApiHandler } from "blitz"
+import db from "db"
+
+const handler: BlitzApiHandler = async (req, res) => {
+  const module = await db.module.findMany({})
+
+  res.statusCode = 200
+  res.setHeader("Content-Type", "application/json")
+  res.end(JSON.stringify(module))
+}
+
+export default handler
+```
+
 Before being acquired, we ran this through Quirrel.dev itself - now we host our own instance over at Railway based on [our own fork](https://github.com/libscie/quirrel).
 
 ### `react`
@@ -89,6 +106,9 @@ Used to deal with consent for optional cookies.
 
 ### `react-dom`
 ### `react-flow-renderer`
+
+Used to generate module maps.
+
 ### `react-helmet`
 ### `react-hot-toast`
 ### `react-instantsearch-dom`
@@ -145,6 +165,8 @@ See also the [Stripe docs](https://stripe.com/docs/testing#testing-interactively
 ### `typescript`
 ### `xml-js`
 ### `zod`
+
+Used to validate input.
 
 ## Developer dependencies
 
