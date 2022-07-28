@@ -60,44 +60,6 @@ There are a bunch of paths in the application. Here we provide an easy to naviga
     
 ## `/[handle]`
 
-## Dependency upgrades
-
-Upgrades are important to maintain an up-to-date codebase. This helps us:
-
-- Fix known security issues
-- Introduce improvements as we're downstream from a lot of code
-- Reduce risk by continuously checking upgrades
-
-Please verify the following checklists if you're upgrading a dependency as provided by `dependabot`.
-
-Note that `dependabot` starts rebasing PRs after another upgrade has been merged. It's not the end of the world if you merge while it's doing that, but it is preferred you let the rebase finish. If it's ongoing you'll see the following at the original comment of the pull request:
-
-> ⚠️ Dependabot is rebasing this PR ⚠️
-
-### Major
-
-- [ ] Do the release notes indicate relevant breaking changes?
-- [ ] Does the Heroku deploy complete?
-- [ ] Does the functionality the dependency provides still function as expected?
-- Anything off?
-
-### Minor
-
-- [ ] Do the release notes indicate relevant breaking changes?
-- [ ] Does the Heroku deploy complete?
-- [ ] Does the functionality the dependency provides still function as expected?
-- Anything off?
-
-This also checks for breaking changes as not everybody follows [SemVer](https://semver.org/) correctly, where only major versions can have breaking changes.
-
-### Patch
-
-- [ ] Does the dependabot compatibility score provide reason for concern?
-![Screenshot 2022-06-27 at 22 29 26](https://user-images.githubusercontent.com/2946344/176030435-bc70ce9a-cfc6-4869-8373-bc23ec83c283.png)
-- [ ] Does the Heroku deploy complete?
-- [ ] Does the functionality the dependency provides still function as expected?
-- Anything off?
-
 ## Quirks
 
 As with any piece of software, there are quirks that are important to know but difficult to discover/observe. Below an enumeration of quirks that we have noticed while creating and maintaining this repository:
