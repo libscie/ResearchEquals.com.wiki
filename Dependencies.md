@@ -53,9 +53,6 @@ This also checks for breaking changes as not everybody follows [SemVer](https://
 ## `@headlessui/react`
 ## `@prisma/client`
 ## `@react-pdf-viewer/core`
-## `@stripe/stripe-js`
-
-Candidate for deletion - unclear what functionality it serves over stripe
 
 ## `@tailwindcss/forms`
 ## `@tailwindcss/line-clamp`
