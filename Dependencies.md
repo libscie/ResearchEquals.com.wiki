@@ -116,6 +116,9 @@ Used to send transactional and broadcast emails using [Postmark](https://postmar
 
 ## `prisma`
 
+## [`quill`](https://quilljs.com/)
+
+WYSIWYG editor. See also [`react-quilljs`](#react-quilljshttpswwwnpmjscompackagereact-quilljs)
 
 ## `quirrel`
 
@@ -162,6 +165,10 @@ Candidate for deletion - unclear what function it fulfills (but deletion needs t
 
 ## `react-markdown`
 ## `react-media-hook`
+## [`react-quilljs`](https://www.npmjs.com/package/react-quilljs)
+
+React component for the WYSIWYG editor [`quill`](#quillhttpsquilljscom).
+
 ## `react-syntax-highlighter`
 ## `react-tooltip`
 ## `react-xarrows`
