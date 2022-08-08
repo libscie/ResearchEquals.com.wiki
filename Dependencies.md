@@ -89,6 +89,10 @@ Helps run pre-commit and pre-push hooks.
 
 This is a candidate for moving to devDependencies potentially.
 
+## `i18next`
+
+Used to handle localization. See also [`react-i18next`](#react-i18nexthttpsreacti18nextcom) and [Localization](https://github.com/libscie/ResearchEquals.com/wiki/Localization)
+
 ## `markdown-it`
 ## `moment`
 ## `passport-orcid`
@@ -148,6 +152,10 @@ Used to generate module maps.
 
 ## `react-helmet`
 ## `react-hot-toast`
+## [`react-i18next`](https://react.i18next.com/)
+
+Used to handle localization in React. See also [`i18next`](#i18next) and [Localization](https://github.com/libscie/ResearchEquals.com/wiki/Localization).
+
 ## `react-instantsearch-dom`
 
 Candidate for deletion - unclear what function it fulfills (but deletion needs to be tested).
