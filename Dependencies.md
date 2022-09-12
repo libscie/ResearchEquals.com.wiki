@@ -56,6 +56,9 @@ This also checks for breaking changes as not everybody follows [SemVer](https://
 
 ## `@tailwindcss/forms`
 ## `@tailwindcss/line-clamp`
+
+Used to truncate the module title in `app/core/components/ModuleCard.tsx`.
+
 ## `@uploadcare/react-widget`
 ## `algoliasearch`
 ## `autoprefixer`
