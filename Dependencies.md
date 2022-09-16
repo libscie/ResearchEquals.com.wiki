@@ -231,3 +231,4 @@ Used to validate input.
 ## `prettier-plugin-prisma`
 ## `prettier-plugin-tailwindcss`
 ## `pretty-quick`
+## `tsx`
