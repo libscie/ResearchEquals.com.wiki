@@ -232,3 +232,6 @@ Used to validate input.
 ## `prettier-plugin-tailwindcss`
 ## `pretty-quick`
 ## `tsx`
+
+Used to test the CrossRef deposit process via `npm run test:xml`.
+Introduced in [#614](https://github.com/libscie/ResearchEquals.com/pull/614).
