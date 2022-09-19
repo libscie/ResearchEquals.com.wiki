@@ -209,7 +209,7 @@ stripe listen --forward-to localhost:3000/api/stripe_webhook
 If you want to test this, you can use the following test creditcard
 
 ```
-CC Nr: 4242 4242 4242
+CC Nr: 4242 4242 4242 4242
 Expiration date: 10/30
 CVC: 000
 ```
