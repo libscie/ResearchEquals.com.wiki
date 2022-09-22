@@ -174,6 +174,13 @@ Candidate for deletion - unclear what function it fulfills (but deletion needs t
 
 ## `react-markdown`
 ## `react-media-hook`
+
+Used to detect the dark mode via `useMediaPredicate()`. For example:
+
+```js
+  const prefersDarkMode = useMediaPredicate("(prefers-color-scheme: dark)")
+```
+
 ## [`react-quilljs`](https://www.npmjs.com/package/react-quilljs)
 
 React component for the WYSIWYG editor [`quill`](#quillhttpsquilljscom).
