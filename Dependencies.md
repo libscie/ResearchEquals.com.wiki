@@ -65,6 +65,9 @@ Used to truncate the module title in `app/core/components/ModuleCard.tsx`.
 ## `@uploadcare/react-widget`
 ## `algoliasearch`
 ## `autoprefixer`
+
+Installed together with Tailwind as a peer depenedency. ([doc](https://tailwindcss.com/docs/guides/nextjs))
+
 ## `axios`
 
 Used to send CrossRef XML data in a PUT request.
