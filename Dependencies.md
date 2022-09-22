@@ -50,6 +50,9 @@ This also checks for breaking changes as not everybody follows [SemVer](https://
 ## `@carbon/icons-react`
 ## `@faker-js/faker`
 ## `@floating-ui/dom`
+
+[`@floating-ui/dom`](https://github.com/floating-ui/floating-ui) is used for showing the tooltips for the icons on the root page (`/`). (as mentioned in [Issue #725](https://github.com/libscie/ResearchEquals.com/issues/725))
+
 ## `@headlessui/react`
 ## `@prisma/client`
 ## `@react-pdf-viewer/core`
