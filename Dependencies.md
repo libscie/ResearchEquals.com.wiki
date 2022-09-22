@@ -175,10 +175,14 @@ Candidate for deletion - unclear what function it fulfills (but deletion needs t
 ## `react-markdown`
 ## `react-media-hook`
 
-Used to detect the dark mode via `useMediaPredicate()`. For example:
+Used to detect the dark mode and min-width via `useMediaPredicate()`. For example:
 
 ```js
-  const prefersDarkMode = useMediaPredicate("(prefers-color-scheme: dark)")
+const prefersDarkMode = useMediaPredicate("(prefers-color-scheme: dark)")
+```
+
+```js
+const biggerWindow = useMediaPredicate("(min-width: 640px)")
 ```
 
 ## [`react-quilljs`](https://www.npmjs.com/package/react-quilljs)
