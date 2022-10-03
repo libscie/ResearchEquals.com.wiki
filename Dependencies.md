@@ -119,6 +119,9 @@ When upgrading, please ensure the hardcoded links to `pdfjs-dist` are update acc
 ```
 
 ## `postcss`
+
+Installed as a dependency to `tailwind` ([Tailwind Doc](https://tailwindcss.com/docs/guides/nextjs))
+
 ## `postmark`
 
 Used to send transactional and broadcast emails using [Postmark](https://postmarkapp.com/).
