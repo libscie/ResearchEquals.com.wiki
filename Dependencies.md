@@ -220,20 +220,32 @@ Used for payment integrations.
 
 Cannot be tested with automated deployments, because this needs Stripe webhooks to be active. Because Heroku deployment apps have a priori not known URLs, we do not have a priori accepted webhooks.
 
-To run a test webhook locally you need to run (install [stripe-cli](https://stripe.com/docs/stripe-cli) first):
+### How to test `stripe` on local 
+
+> Figured out via [Issue 721](https://github.com/libscie/ResearchEquals.com/issues/721#issuecomment-1261413188)
+
+1. Create an account on Stripe
+2. Add products. Any names will work (e.g., "Collaborative Collection", "Community Collection")
+3. Get the API IDs of the products (`price_***`)
+4. Update the API IDs in the seeding script (`seeds.ts`)
+5. Seed the database (`blitz db seed`)
+6. Run the Stripe CLI (install [stripe-cli](https://stripe.com/docs/stripe-cli) first): 
 
 ```
 stripe listen --forward-to localhost:3000/api/stripe_webhook
 ```
 
-If you want to test this, you can use the following test creditcard
+7. Match the Stripe secrets with your Stripe account (`STRIPE_SECRET_KEY`, `STRIPE_PUBLISHABLE_KEY`, and `STRIPE_WEBHOOK_SECRET`). `STRIPE_WEBHOOK_SECRET` is shown in the console when Stripe CLI is running. 
+8. Start the app and complete the transaction with the following test credit card 💳 
 
 ```
 CC Nr: 4242 4242 4242 4242
-Expiration date: 10/30
+Expiration date: 10/30 (any future date)
 CVC: 000
+Address: (any address)
 ```
 
+ 
 See also the [Stripe docs](https://stripe.com/docs/testing#testing-interactively).
 
 ## `tailwindcss`
