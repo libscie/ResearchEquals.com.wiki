@@ -48,6 +48,9 @@ This also checks for breaking changes as not everybody follows [SemVer](https://
 
 ## `@algolia/autocomplete-js`
 ## `@carbon/icons-react`
+
+Used to render icons. The icons are listed [here](https://carbondesignsystem.com/guidelines/icons/library/).
+
 ## `@faker-js/faker`
 ## `@floating-ui/dom`
 
