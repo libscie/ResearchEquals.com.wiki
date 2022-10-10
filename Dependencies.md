@@ -103,7 +103,7 @@ This is a candidate for moving to devDependencies potentially.
 
 ## `i18next`
 
-Used to handle localization. See also [`react-i18next`](#react-i18nexthttpsreacti18nextcom) and [Localization](https://github.com/libscie/ResearchEquals.com/wiki/Localization)
+Used to handle localization (e.g., the hero and the subtitle). See also [`react-i18next`](#react-i18nexthttpsreacti18nextcom) and [Localization](https://github.com/libscie/ResearchEquals.com/wiki/Localization)
 
 ## `markdown-it`
 ## `moment`
