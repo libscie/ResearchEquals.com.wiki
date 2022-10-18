@@ -137,7 +137,7 @@ WYSIWYG editor. See also [`react-quilljs`](#react-quilljshttpswwwnpmjscompackage
 
 ## `quirrel`
 
-Used to run periodic jobs.
+Used to run periodic jobs. 
 
 To add new periodic jobs, please see the documentation. Best way is to add a custom API route to test the query in first. For example:
 
@@ -156,7 +156,9 @@ const handler: BlitzApiHandler = async (req, res) => {
 export default handler
 ```
 
-Before being acquired, we ran this through Quirrel.dev itself - now we host our own instance over at Railway based on [our own fork](https://github.com/libscie/quirrel).
+To test jobs, please visit your local instance of Quirrel - it usually runs on `http://127.0.0.1:9181` or the address printed in the console when running `npm run dev`.
+
+Before being [acquired by Netlify](https://dev.to/quirrel/quirrel-is-acquired-and-i-am-joining-netlify-dha), we ran this through Quirrel.dev itself - now we host our own instance over at Railway based on [our own fork](https://github.com/libscie/quirrel).
 
 ## `react`
 ## [`react-cookie-consent`](https://github.com/Mastermindzh/react-cookie-consent)
