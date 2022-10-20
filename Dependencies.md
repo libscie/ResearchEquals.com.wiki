@@ -66,7 +66,7 @@ Used to truncate the module title in `app/core/components/ModuleCard.tsx`.
 ## `algoliasearch`
 ## `autoprefixer`
 
-Installed together with Tailwind as a peer depenedency. ([doc](https://tailwindcss.com/docs/guides/nextjs))
+Installed together with Tailwind as a peer dependency. ([doc](https://tailwindcss.com/docs/guides/nextjs))
 
 ## `axios`
 
@@ -257,6 +257,9 @@ Address: (any address)
 See also the [Stripe docs](https://stripe.com/docs/testing#testing-interactively).
 
 ## `tailwindcss`
+
+Used to style the app. Installed together with `postcss` & `autoprefixer`.
+
 ## `typescript`
 ## `xml-js`
 ## `zod`
