@@ -280,7 +280,7 @@ Used to test the CrossRef deposit process via `npm run test:xml`.
 
 
 ```
-    "test:xml": "tsx app/core/crossref/rawtest.ts",
-``
+    "test:xml": "tsx app/core/crossref/rawtest.ts"
+```
 
 Introduced in [#614](https://github.com/libscie/ResearchEquals.com/pull/614).
