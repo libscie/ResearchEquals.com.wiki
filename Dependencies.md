@@ -75,7 +75,7 @@ Used to send CrossRef XML data in a PUT request.
 ## `blitz`
 ## `concurrently`
 
-Used to run multiple processes during development.
+Used to run multiple processes during development. (`npm run dev`)
 
 Candidate for moving to `devDependencies`.
 
