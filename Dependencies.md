@@ -195,12 +195,6 @@ const biggerWindow = useMediaPredicate("(min-width: 640px)")
 React component for the WYSIWYG editor [`quill`](#quillhttpsquilljscom).
 
 ## `react-syntax-highlighter`
-## `react-tooltip`
-
-Used to show tooltips on the marketing page
-<img width="252" alt="image" src="https://user-images.githubusercontent.com/17035406/196770061-429c38d9-b0e5-47e3-93d8-4355b3f11a11.png">
-
-
 
 ## `react-xarrows`
 ## `recharts`
