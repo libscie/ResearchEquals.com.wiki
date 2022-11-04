@@ -201,6 +201,8 @@ Used to manage state in the app.
 
 If you're looking to learn how `recoil` works, [check out this free course](https://learnrecoil.com/).
 
+Logging may get too noisy on local. If so, set `RECOIL_DUPLICATE_ATOM_KEY_CHECKING_ENABLED=FALSE` in `.env.local` (See [this issue](https://github.com/libscie/ResearchEquals.com/issues/758))
+
 ## [`recoil-persist`](https://www.npmjs.com/package/recoil-persist)
 
 Effect used to store recoil state in `localStorage`. 
