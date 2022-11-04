@@ -112,12 +112,6 @@ Used to connect accounts to ORCID.
 
 Needed for `@react-pdf-viewer/core` to function.
 
-When upgrading, please ensure the hardcoded links to `pdfjs-dist` are update accordingly. For example:
-
-```jsx
-<Worker workerUrl="https://unpkg.com/pdfjs-dist@x.y.z/build/pdf.worker.min.js">
-```
-
 ## `postcss`
 
 Installed as a dependency to `tailwind` ([Tailwind Doc](https://tailwindcss.com/docs/guides/nextjs))
