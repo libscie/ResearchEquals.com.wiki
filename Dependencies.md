@@ -68,7 +68,7 @@ Used to truncate the module title in `app/core/components/ModuleCard.tsx`.
 ## `@uploadcare/react-widget`
 ## `algoliasearch`
 
-Used to communicate with Algolia's search API.
+Used to communicate with Algolia's search API. ([docs](https://www.algolia.com/doc/api-client/getting-started/install/javascript))
 
 ## `autoprefixer`
 
