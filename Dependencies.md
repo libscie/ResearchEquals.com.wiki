@@ -122,6 +122,8 @@ Used to send transactional and broadcast emails using [Postmark](https://postmar
 
 ## `prisma`
 
+Prisma CLI. Used to manage db.
+
 ## [`quill`](https://quilljs.com/)
 
 WYSIWYG editor. See also [`react-quilljs`](#react-quilljshttpswwwnpmjscompackagereact-quilljs)
