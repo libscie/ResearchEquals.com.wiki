@@ -61,6 +61,9 @@ Used to perform CRUD with the db.
 ## `@react-pdf-viewer/core`
 
 ## `@tailwindcss/forms`
+
+Used to style form elements via tailwind.
+
 ## `@tailwindcss/line-clamp`
 
 Used to truncate the module title in `app/core/components/ModuleCard.tsx`.
