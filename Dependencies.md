@@ -67,6 +67,9 @@ Used to truncate the module title in `app/core/components/ModuleCard.tsx`.
 
 ## `@uploadcare/react-widget`
 ## `algoliasearch`
+
+Used to communicate with Algolia's search API.
+
 ## `autoprefixer`
 
 Installed together with Tailwind as a peer dependency. ([doc](https://tailwindcss.com/docs/guides/nextjs))
