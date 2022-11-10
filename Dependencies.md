@@ -55,6 +55,9 @@ Used to render icons. The icons are listed [here](https://carbondesignsystem.com
 
 ## `@headlessui/react`
 ## `@prisma/client`
+
+Used to perform CRUD with the db.
+
 ## `@react-pdf-viewer/core`
 
 ## `@tailwindcss/forms`
