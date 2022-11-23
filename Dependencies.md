@@ -47,6 +47,20 @@ This also checks for breaking changes as not everybody follows [SemVer](https://
 # Main dependencies
 
 ## `@algolia/autocomplete-js`
+
+## `@blitzjs/auth`
+
+Used to do authentication and authorization in the app ([documentation](https://blitzjs.com/docs/auth)). Introduced in Blitz 2.0.
+
+## `@blitzjs/next` 
+
+Used to make use of Next-specific functionality of Blitz ([documentation](https://blitzjs.com/docs/blitzjs-next)). Introduced in Blitz 2.0.
+
+## `@blitzjs/rpc`
+
+Used for query and mutation resolvers of Blitz ([documentation](https://blitzjs.com/docs/rpc-setup)). Introduced in Blitz 2.0.
+
+
 ## `@carbon/icons-react`
 
 Used to render icons. The icons are listed [here](https://carbondesignsystem.com/guidelines/icons/library/).
