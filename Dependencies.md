@@ -127,6 +127,11 @@ Used to handle localization (e.g., the hero and the subtitle). See also [`react-
 
 ## `markdown-it`
 ## `moment`
+
+## `next`
+
+[Next.js](https://nextjs.org/) library. The React framework we are using. 
+
 ## `passport-orcid`
 
 Used to connect accounts to ORCID.
