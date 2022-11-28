@@ -288,12 +288,48 @@ Used to validate input.
 
 # Developer dependencies
 
+## [`@testing-library/jest-dom`](https://testing-library.com/docs/ecosystem-jest-dom/)
+
+Used to test DOM elements via Jest.
+
+## [`@testing-library/react`](https://testing-library.com/docs/react-testing-library/intro/)
+
+Used to test React components.
+
+## [`@testing-library/react-hooks`](https://react-hooks-testing-library.com/)
+
+Used to test React hooks.
+
+## `@typescript-eslint/eslint-plugin`
+
+Used to lint our code.
+
+## `eslint-config-next`
+
+An ESLint configuration for Next.js
+
+## [`eslint-config-prettier`](https://github.com/prettier/eslint-config-prettier)
+
+An ESLint configuration for prettier. 
+
+## `jest`
+
+Used to run tests.
+
+## `jest-environment-jsdom`
+
+Used to run tests, required by jest.
+
 ## `@types/react`
 ## `lint-staged`
 ## `prettier`
 ## `prettier-plugin-prisma`
 ## `prettier-plugin-tailwindcss`
 ## `pretty-quick`
+## `ts-jest`
+
+Used to run jest.
+
 ## `tsx`
 
 Used to test the CrossRef deposit process via `npm run test:xml`.
