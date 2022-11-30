@@ -18,6 +18,13 @@ Please note the following quirks while using codespaces:
 
 If any questions come up, feel free to discuss this in the Discord channel. Nothing is set in stone, a lot of things have their reasons (see [Chesterton's fence](https://fs.blog/chestertons-fence/)), and things change. So if the spending limit needs to be updated, timeouts need to be adjusted, raise it and we can revisit the thing. 
 
+## Testing Stripe in Codespaces
+
+You can test Stripe payment in Codespaces, by running the CLI from a Docker image:
+```
+docker run --network="host" --rm -it stripe/stripe-cli listen --forward-to localhost:3000/api/stripe_webhook --api-key $STRIPE_SECRET_KEY
+```
+
 # Quality assurance
 
 ## Deployment
