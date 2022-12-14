@@ -203,7 +203,11 @@ Candidate for deletion - unclear what function it fulfills (but deletion needs t
 
 ## `react-markdown`
 
-Used to render Markdown for the main files. (e.g., [main file](https://www.researchequals.com/api/modules/main/tc3y-r8fs) from [Many Paths module](https://www.researchequals.com/modules/tc3y-r8fs))
+Used to render Markdown for the main files.
+
+Markdown files that can be used for testing:
+1. [Test markdown file](https://github.com/libscie/ResearchEquals.com/files/9839929/test-markdown.md)
+2. The [main file](https://www.researchequals.com/api/modules/main/tc3y-r8fs) from [Many Paths module](https://www.researchequals.com/modules/tc3y-r8fs)
 
 ## `react-media-hook`
 
