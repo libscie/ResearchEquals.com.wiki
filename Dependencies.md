@@ -202,6 +202,9 @@ Used to handle localization in React. See also [`i18next`](#i18next) and [Locali
 Candidate for deletion - unclear what function it fulfills (but deletion needs to be tested).
 
 ## `react-markdown`
+
+Used to render Markdown for the main files. (e.g., [main file](https://www.researchequals.com/api/modules/main/tc3y-r8fs) from [Many Paths module](https://www.researchequals.com/modules/tc3y-r8fs))
+
 ## `react-media-hook`
 
 Used to detect the dark mode and min-width via `useMediaPredicate()`. For example:
