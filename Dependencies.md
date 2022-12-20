@@ -177,7 +177,7 @@ const handler: BlitzApiHandler = async (req, res) => {
 export default handler
 ```
 
-To test jobs, please visit your local instance of Quirrel - it usually runs on `http://127.0.0.1:9181` or the address printed in the console when running `npm run dev`.
+To test jobs, please visit your local instance of Quirrel - it usually runs on `http://127.0.0.1:9181` or the address printed in the console when running `npm run dev`. After invoking the job, check the console if you're testing. Make sure the test app deployment works too.
 
 Before being [acquired by Netlify](https://dev.to/quirrel/quirrel-is-acquired-and-i-am-joining-netlify-dha), we ran this through Quirrel.dev itself - now we host our own instance over at Railway based on [our own fork](https://github.com/libscie/quirrel).
 
