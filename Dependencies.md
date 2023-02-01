@@ -93,7 +93,12 @@ Installed together with Tailwind as a peer dependency. ([doc](https://tailwindcs
 
 ## `axios`
 
-Used to send CrossRef XML data in a PUT request.
+Used to 
+
+- send CrossRef XML data in a PUT request
+- to get metadata when adding a reference module via DOI `createReferenceModule`
+- handle payment with Stripe
+- communicate with Uploadcare (main & supporting files, changing avatar)
 
 ## `blitz`
 ## `concurrently`
