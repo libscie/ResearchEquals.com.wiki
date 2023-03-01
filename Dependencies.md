@@ -68,6 +68,9 @@ Used to render icons. The icons are listed [here](https://carbondesignsystem.com
 ## `@faker-js/faker`
 
 ## `@headlessui/react`
+
+Used to render UI components
+
 ## `@prisma/client`
 
 Used to perform CRUD with the db.
