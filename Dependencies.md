@@ -335,7 +335,10 @@ Used to run tests.
 
 Used to run tests, required by jest.
 
-## `@types/react`
+## [`@types/react`](https://www.npmjs.com/package/@types/react)
+
+Used to obtain type definitions for React.
+
 ## `lint-staged`
 ## `prettier`
 ## `prettier-plugin-prisma`
