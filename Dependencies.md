@@ -98,10 +98,10 @@ Installed together with Tailwind as a peer dependency. ([doc](https://tailwindcs
 
 Used to 
 
-- send CrossRef XML data in a PUT request
-- to get metadata when adding a reference module via DOI `createReferenceModule`
-- handle payment with Stripe
 - communicate with Uploadcare (main & supporting files, changing avatar)
+- get metadata when adding a reference module via DOI `createReferenceModule`
+- handle payment with Stripe
+- send CrossRef XML data in a PUT request
 
 ## `blitz`
 ## `concurrently`
