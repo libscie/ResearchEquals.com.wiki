@@ -291,6 +291,17 @@ Address: (any address)
  
 See also the [Stripe docs](https://stripe.com/docs/testing#testing-interactively).
 
+### Stripe testing checklist
+
+- Publishing a module 
+  - Pay what you want when publishing a module
+  - Closed license payments 
+- Collections
+  - Collaborative
+  - Community
+  - Upgrade collection
+- Supporting membership dues 
+
 ## `tailwindcss`
 
 Used to style the app. Installed together with `postcss` & `autoprefixer`.
