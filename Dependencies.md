@@ -255,6 +255,9 @@ Effect used to store recoil state in `localStorage`.
 Candidate for deletion if we implement in our own project. Used primarily for convenience's sake.
 
 ## `rehype-katex`
+
+Used to render equations on Markdown files
+
 ## `remark-gfm`
 ## `remark-math`
 ## `stripe`
