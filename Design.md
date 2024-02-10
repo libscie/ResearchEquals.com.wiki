@@ -1,3 +1,6 @@
+> [!WARNING]  
+> This page is deprecated and may be removed soon.
+
 ## `z-index`
 
 Category | Element | Currently | Should be
