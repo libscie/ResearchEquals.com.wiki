@@ -7,4 +7,4 @@ We [work openly](https://wiki.mozilla.org/Working_open#Open_vs._Transparent), wh
 ## Helpful resources
 
 - [Join our Discord](https://discord.gg/SefsGJWWSw) to chat about things informally
-- [ResearchEquals user stories](https://github.com/orgs/libscie/projects/4) (started in February 2024)
+- [User stories](https://github.com/orgs/libscie/projects/4) (started in February 2024)
