@@ -26,6 +26,8 @@ Please note that you may need to logout and log back in for this to become activ
 ## /imprint
 ## /invitations
 ## /login
+## /membership-area
+## /membership-area/[slug]
 ## /modules/[suffix]
 ## /privacy
 ## /reset-password
