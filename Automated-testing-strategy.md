@@ -1,3 +1,6 @@
+> [!WARNING]  
+> This page is deprecated and may be removed soon.
+
 # Why we want automated tests
 
 1. Our [[theory of change](https://libscie.org/theory-of-change/)](https://libscie.org/theory-of-change/) identifies community efforts as a key enabler of success. It also identifies that technology changes as a potential risk for maintenance and development. Thus, it is in our interest (a) to make participating in the development of ResearchEquals as easy as possible for our community, and (b) to make the process of maintaining and testing the app as easy as possible. Automated tests can help us achieve our goals.
