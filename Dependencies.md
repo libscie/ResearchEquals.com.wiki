@@ -1,3 +1,6 @@
+> [!WARNING]  
+> This page is deprecated and may be removed soon.
+
 Below, you can find the latest dependencies involved in this project. We separate dependencies like the [`package.json`](https://github.com/libscie/ResearchEquals.com/blob/main/package.json), based on main dependencies and developer dependencies (`devDependencies`). 
 
 If you're looking to upgrade a dependency, it's helpful to inspect the [Upgrade tips](#upgrade-tips) and view any additional information on the dependency itself
