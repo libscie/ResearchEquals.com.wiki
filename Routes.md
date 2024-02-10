@@ -1,4 +1,41 @@
 
+## Overview
+
+| **Route**                     | Version 2    |
+| ----------------------------- | ------------ |
+| `/`                           |              |
+| `/[handle]`                   | `/@[handle]` |
+| `/admin`                      |              |
+| `/admin/broadcast-all`        | DEPRECATED   |
+| `/admin/broadcast-marketing`  | DEPRECATED   |
+| `/admin/broadcast-supporting` | DEPRECATED   |
+| `/admin/remint-collection`    | DEPRECATED   |
+| `/admin/remint-module`        | DEPRECATED   |
+| `/admin/supporting-event`     | DEPRECATED   |
+| `/browse`                     | DEPRECATED   |
+| `/coc`                        | `/legal/coc` |
+| `/collections`                |              |
+| `/collections/[suffix]`       |              |
+| `/collections/[suffix]/admin` | DEPRECATED   |
+| `/dashboard`                  |              |
+| `/dpa`                        |              |
+| `/drafts`                     |              |
+| `/faq`                        |              |
+| `/forgot-password`            |              |
+| `/graph`                      | DEPRECATED   |
+| `/imprint`                    |              |
+| `/invitations`                | DEPRECATED   |
+| `/login`                      |              |
+| `/membership-area`            | DEPRECATED   |
+| `/membership-area/[slug]`     | DEPRECATED   |
+| `/modules/[suffix]`           |              |
+| `/privacy`                    |              |
+| `/reset-password`             |              |
+| `/right-of-withdrawal`        |              |
+| `/signup`                     |              |
+| `/stats`                      | DEPRECATED   |
+| `/supporting-member`          | DEPRECATED   |
+| `/terms`                      |              |
 
 ## /
 ## /[handle]
