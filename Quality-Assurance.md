@@ -1,3 +1,6 @@
+> [!WARNING]  
+> This page is deprecated and may be removed soon.
+
 ## Deployment
 
 We maintain a staged deployment process for quality assurance. You can find a diagram below showcasing the main structure, and more details in each section below (testing - staging - production).
