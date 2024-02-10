@@ -1,3 +1,5 @@
+
+
 ## /
 ## /[handle]
 ## /admin
@@ -33,5 +35,6 @@ Please note that you may need to logout and log back in for this to become activ
 ## /reset-password
 ## /right-of-withdrawal
 ## /signup
+## /stats
 ## /supporting-member
 ## /terms
