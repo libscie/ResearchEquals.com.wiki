@@ -3,6 +3,7 @@ We use a variety of tools and applications to develop, maintain, and deploy Rese
 ## Algolia
 ## Blitzjs
 ## Cloudflare DNS
+## Crisp chat
 ## Crossref
 ## Flightcontrol
 ## GitHub
