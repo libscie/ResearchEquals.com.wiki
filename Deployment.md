@@ -12,3 +12,8 @@ Both deployment mechanisms are mission critical in their own ways. We rely on
 - Production deployments **must be fail safe**. For our purposes this means that the website must remain functioning if the latest deployment fails. 
 
 ## Preview
+
+- Preview deployments must be created for each pull request. Preferably remote.
+- Preview deployments are perfect arena's for proactive testing
+    - A11y testing
+    - Lighthouse scoring

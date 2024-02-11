@@ -1,5 +1,8 @@
+## Design guidelines
+
+
 > [!WARNING]  
-> This page is deprecated and may be removed soon.
+> This following is deprecated and may be removed soon. It is only kept for as long as is needed.
 
 ## `z-index`
 
@@ -19,3 +22,33 @@ General content | Other content | 0 | 0
 
 
 <p>(For any places where we can remove the z-index declaration, and it works, we may want to remove it…)</p>
+
+
+### Design guidelines
+- The people bring the color - the life - to the pages, not the platform itself. 
+	- The more happens, the more vibrant it is. The community is the lifeblood
+	- The platform is but the facilitator
+- Researchers still like paper. So let's bring paper into the design
+    - make it printable
+- accessibility is part and parcel of the process. 
+	- Accessibility - [Contrast](https://webaim.org/resources/contrastchecker/) - Keyboard navigation - [ARIA components](https://react-spectrum.adobe.com/react-aria/components.html) - Routes > modals
+
+* Design should evoke ...
+	* ... soothing / calm
+	* ... trustworthy + reliable
+	* ... 
+* Design elements
+	* What are the base shapes to build on?
+	* Base colors
+	* Simplicity over quirky/edgey
+	* Colors + shapes over 
+* Energy efficient
+* Timeless
+* Easy to print
+* Achieves
+	* Scalability
+	* Low energy
+* Lazy loading
+* Design guidelines
+	* Show, don't tell
+	* Why, not how / direct benefit, not explainers
