@@ -1,77 +1,57 @@
 
 ## Overview
 
-| **Route**                     | Version 2    |
-| ----------------------------- | ------------ |
-| `/`                           |              |
-| `/[handle]`                   | `/@[handle]` |
-| `/admin`                      |              |
-| `/admin/broadcast-all`        | DEPRECATED   |
-| `/admin/broadcast-marketing`  | DEPRECATED   |
-| `/admin/broadcast-supporting` | DEPRECATED   |
-| `/admin/remint-collection`    | DEPRECATED   |
-| `/admin/remint-module`        | DEPRECATED   |
-| `/admin/supporting-event`     | DEPRECATED   |
-| `/browse`                     | DEPRECATED   |
-| `/coc`                        | `/legal/coc` |
-| `/collections`                |              |
-| `/collections/[suffix]`       |              |
-| `/collections/[suffix]/admin` | DEPRECATED   |
-| `/dashboard`                  |              |
-| `/dpa`                        |              |
-| `/drafts`                     |              |
-| `/faq`                        |              |
-| `/forgot-password`            |              |
-| `/graph`                      | DEPRECATED   |
-| `/imprint`                    |              |
-| `/invitations`                | DEPRECATED   |
-| `/login`                      |              |
-| `/membership-area`            | DEPRECATED   |
-| `/membership-area/[slug]`     | DEPRECATED   |
-| `/modules/[suffix]`           |              |
-| `/privacy`                    |              |
-| `/reset-password`             |              |
-| `/right-of-withdrawal`        |              |
-| `/signup`                     |              |
-| `/stats`                      | DEPRECATED   |
-| `/supporting-member`          | DEPRECATED   |
-| `/terms`                      |              |
-
-## /
-## /[handle]
-## /admin
-
-This is a special route. Only users with the role `SUPERADMIN` can access this and subroutes.
-
-Please note that you may need to logout and log back in for this to become active after you've been upgraded to `SUPERADMIN`.
-
-## /admin/broadcast-all
-## /admin/broadcast-marketing
-## /admin/broadcast-supporting
-## /admin/remint-collection
-## /admin/remint-module
-## /admin/supporting-event
-## /browse
-## /coc
-## /collections
-## /collections/[suffix]
-## /collections/[suffix]/admin
-## /dashboard
-## /dpa
-## /drafts
-## /faq
-## /forgot-password
-## /graph
-## /imprint
-## /invitations
-## /login
-## /membership-area
-## /membership-area/[slug]
-## /modules/[suffix]
-## /privacy
-## /reset-password
-## /right-of-withdrawal
-## /signup
-## /stats
-## /supporting-member
-## /terms
+| **Version 1**                                                | **Version 2**        |
+| ------------------------------------------------------------ | -------------------- |
+| `/`                                                          |                      |
+|                                                              | `/create/collection` |
+|                                                              | `/create/module`     |
+|                                                              | `/settings`          |
+| `/.well-known/apple-developer-merchantid-domain-association` |                      |
+| `/[handle]`                                                  | `/@[handle]`         |
+| `/20220916terms-diff`                                        |                      |
+| `/20230221terms-diff`                                        |                      |
+| `/admin/broadcast-all`                                       | DEPRECATED           |
+| `/admin/broadcast-marketing`                                 | DEPRECATED           |
+| `/admin/broadcast-supporting`                                | DEPRECATED           |
+| `/admin/remint-collection`                                   | DEPRECATED           |
+| `/admin/remint-module`                                       | DEPRECATED           |
+| `/admin/supporting-event`                                    | DEPRECATED           |
+| `/admin`                                                     |                      |
+| `/api/[suffix]/upgrade-collection`                           |                      |
+| `/api/avatars/[handle]`                                      |                      |
+| `/api/collections`                                           |                      |
+| `/api/modules/main/[suffix]`                                 |                      |
+| `/api/modules/supporting/[suffix]/[filename]`                |                      |
+| `/api/modules`                                               |                      |
+| `/api/rss/collections/[suffix]`                              |                      |
+| `/browse`                                                    | DEPRECATED           |
+| `/coc`                                                       | `/legal/coc`         |
+| `/collections/[suffix]/admin`                                | DEPRECATED           |
+| `/collections/[suffix]`                                      |                      |
+| `/collections`                                               |                      |
+| `/dashboard`                                                 |                      |
+| `/dpa`                                                       |                      |
+| `/drafts`                                                    |                      |
+| `/faq`                                                       | `/faqs`              |
+| `/forgot-password`                                           |                      |
+| `/graph`                                                     | DEPRECATED           |
+| `/imprint`                                                   |                      |
+| `/invitations`                                               | DEPRECATED           |
+| `/legal/20231204diff-poison`                                 |                      |
+| `/legal/20231204diff-privacy`                                |                      |
+| `/legal/20231204diff-right-of-withdrawal`                    |                      |
+| `/legal/20231204diff-terms`                                  |                      |
+| `/legal/poison-pill`                                         |                      |
+| `/login`                                                     |                      |
+| `/membership-area/[slug]`                                    | DEPRECATED           |
+| `/membership-area`                                           | DEPRECATED           |
+| `/modules/[suffix]`                                          |                      |
+| `/privacy`                                                   |                      |
+| `/reset-password`                                            |                      |
+| `/right-of-withdrawal`                                       |                      |
+| `/security`                                                  |                      |
+| `/signup`                                                    |                      |
+| `/stats`                                                     | DEPRECATED           |
+| `/supporting-member`                                         | DEPRECATED           |
+| `/terms`                                                     |                      |
