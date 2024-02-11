@@ -13,9 +13,13 @@ We are looking to relaunch on February 1st, 2025 (three years after our initial 
 gantt
     title Version 2 timeline
     dateFormat  YYYY-MM-DD
-    section Project plan
+    section Planning
     Overall timeline           :2024-02-01, 365d
     Consolidate resources on GitHub: 2024-02-01, 29d
+    Overview v1 routes: 2024-02-10, 5d
+    section Design
+    section Legal
+    Legal review data protection EU-US: 2024-02-11, 18d
 ```
 
 ## Helpful resources
