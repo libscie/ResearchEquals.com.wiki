@@ -1,3 +1,13 @@
+## Hero
+Fresh ways to read, review, publish, and curate research.
+Refreshing ways to read, review, publish, and curate research.
+
+One-stop reading, reviewing, publishing, and curating research
+Find, read, review, publish, curate. The entire process happens here.
+
+Research equals a lot. We help you focus on what matters.
+Research equals a process - not a result. Show your process here.
+
 ## /
 
 ### Your research journey made visible & accessible

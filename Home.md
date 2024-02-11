@@ -20,6 +20,7 @@ gantt
     section Design
     section Legal
     Legal review data protection EU-US: 2024-02-11, 18d
+    Notify of changes to terms: 2024-12-01, 14d
 ```
 
 ## Helpful resources
