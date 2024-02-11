@@ -2,7 +2,21 @@ This is **the developer wiki**. For more on how to use ResearchEquals, [visit ou
 
 This wiki is being **written for version 2 of ResearchEquals**. If you are reading this before our relaunch, some of this might not make sense in the current deployment. If you are looking to develop for version 1, the best point of entry is the [README](../../blob/main/README.md).
 
-We [work openly](https://wiki.mozilla.org/Working_open#Open_vs._Transparent), which means that not only do we make information public but we also do our best to make it participatory. If something is not clear to you, that is likely to be a fault on our part.
+**GitHub is our centralized place of consensus building for developers.** This is often called "single source of truth" but this implies there is a clear, singular truth. Nonetheless, everything we do has to go through GitHub to go into production, so we keep the important things close by. This means the core of consensus building happens in [the repository](https://github.com/libscie/ResearchEquals), [the issues](https://github.com/libscie/ResearchEquals.com/issues), [the pull requests](https://github.com/libscie/ResearchEquals.com/pulls), [the projects](https://github.com/libscie/ResearchEquals.com/projects?query=is%3Aopen), and [this wiki](https://github.com/libscie/ResearchEquals.com/wiki). At this time, we opt not to use the discussion forum.
+
+## Planning 
+
+We are looking to relaunch on February 1st, 2025 (three years after our initial launch 🥳). This is not a hard plan just yet, as we are still looking at how to get there. 
+
+```mermaid
+%%{init: {"theme": "forest"}}%%
+gantt
+    title Version 2 timeline
+    dateFormat  YYYY-MM-DD
+    section Project plan
+    Overall timeline           :2024-02-01, 365d
+    Consolidate resources on GitHub: 2024-02-01, 29d
+```
 
 ## Helpful resources
 
