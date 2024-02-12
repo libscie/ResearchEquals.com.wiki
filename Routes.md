@@ -9,8 +9,8 @@
 |                                                              | `/settings`          |            |
 | `/.well-known/apple-developer-merchantid-domain-association` |                      |            |
 | `/[handle]`                                                  | `/@[handle]`         |            |
-| `/20220916terms-diff`                                        |                      |            |
-| `/20230221terms-diff`                                        |                      |            |
+| `/20220916terms-diff`                                        | DEPRECATED           |            |
+| `/20230221terms-diff`                                        | DEPRECATED           |            |
 | `/admin/broadcast-all`                                       | DEPRECATED           |            |
 | `/admin/broadcast-marketing`                                 | DEPRECATED           |            |
 | `/admin/broadcast-supporting`                                | DEPRECATED           |            |
@@ -31,7 +31,7 @@
 | `/collections/[suffix]`                                      |                      |            |
 | `/collections`                                               |                      |            |
 | `/dashboard`                                                 |                      |            |
-| `/dpa`                                                       |                      |            |
+| `/dpa`                                                       | `/legal/dpa`         |            |
 | `/drafts`                                                    |                      |            |
 | `/faq`                                                       | `/faqs`              |            |
 | `/forgot-password`                                           |                      |            |
@@ -47,11 +47,11 @@
 | `/membership-area/[slug]`                                    | DEPRECATED           |            |
 | `/membership-area`                                           | DEPRECATED           |            |
 | `/modules/[suffix]`                                          |                      |            |
-| `/privacy`                                                   |                      |            |
+| `/privacy`                                                   | `/legal/privacy`     |            |
 | `/reset-password`                                            |                      |            |
 | `/right-of-withdrawal`                                       |                      |            |
 | `/security`                                                  |                      |            |
 | `/signup`                                                    |                      |            |
 | `/stats`                                                     | DEPRECATED           |            |
 | `/supporting-member`                                         | DEPRECATED           |            |
-| `/terms`                                                     |                      |            |
+| `/terms`                                                     | `/legal/terms`       |            |

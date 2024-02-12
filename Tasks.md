@@ -27,6 +27,7 @@ This document is to track to do's throughout the rebuild. We are currently in th
 - Social image generation (stable form) - see [Vercel](https://vercel.com/blog/introducing-vercel-og-image-generation-fast-dynamic-social-card-images)
 - Strong search functionality (systematic review + discovery) --> search to collection?
 - versioning modules
+- text editor
 
 ## Comms
 - clear comms strategy

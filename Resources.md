@@ -31,3 +31,5 @@ Those crossed out are no longer a viable candidate.
 - [daisy UI](https://daisyui.com/) - react component library
 - [tailwind css](https://tailwindcss.com/)
 - [tailwind ui](https://tailwindui.com/) - react component library
+- [OpenAlex](https://help.openalex.org/) - open API for academic information
+- 
