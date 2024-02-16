@@ -1,26 +1,26 @@
-## Design guidelines
+## Philosophy
+
+**We bring coherent design** to ResearchEquals, such that it feels like a whole even though the functionality may span different areas of research. This means that **we use simple base designs** that are **extensible**. 
+
+Our design philosophy is **grounded in emotions**. The **base design evokes calm, reliability, and familiarity**. Our **base design is monochromatic** and **mimics analog/paper elements**. This also helps make things printable.
+
+The **vibrancy, energy, and curiosity is brought by people**, not by the designs themselves. Colors are for actions that have consequence - more vibrant colors have more consequence. As a result, the design lives - as more people utilize the platform, the more vibrant the platform becomes (and vice versa). We call this **momentum design**.
+
+Our designs [show, they don't tell](https://en.wikipedia.org/wiki/Show,_don%27t_tell). This is both in  how each element must have a benefit, as well as that **direct feedback supports that they evoke emotion and benefit**. If we have to choose, we design for **accessibility over aesthetics**.
+
+## Guidelines
 
 * We use the open source design tool [Penpot.app](https://penpot.app/)
 * We only use modals where utterly necessary (e.g., confirmation boxes)
 * Every action lives on its own route
-* We believe people bring life to ResearchEquals. We maintain a monochromatic color scheme throughout. Any further color must be produced or lead to an action from a person. The more that happens, the more vibrant the platform becomes (and vice versa).
-* Researchers still like paper - we include aspects from paper into the design
-* We show, not tell
-* Why, not how / direct benefit, not explainers
 * We design for efficiency - to reduce load times, cost to run, and energy usage
   * We do not load additional fonts
-* We attempt to design semi-timeless - what this means is that we do not aim to be trendy, but also not super old. We are designing to slowly evolve over time.
 * Our base color palette is based on Tailwind (remember the monochromatic base colors? Based off of 50, 200, and 950 for lightmode or 950, 800, and 50 for darkmode).
-* If we have to choose, we design for accessibility over aesthetics.
 
+## Design stack
 
-* Design should evoke ...
-	* ... soothing / calm
-	* ... trustworthy + reliable
-* Design elements
-	* What are the base shapes to build on?
-	* Simplicity over quirky/edgey
-	* Colors + shapes over 
+- [ ] Icons
+- [ ] Components
 
 > [!WARNING]  
 > This following is deprecated and may be removed soon. It is only kept for as long as is needed.
