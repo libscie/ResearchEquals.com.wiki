@@ -2,7 +2,15 @@ This is **the developer wiki**. For more on how to use ResearchEquals, [visit ou
 
 This wiki is being **written for version 2 of ResearchEquals**. If you are reading this before our relaunch, some of this might not make sense in the current deployment. If you are looking to develop for version 1, the best point of entry is the [README](../../blob/main/README.md).
 
-**GitHub is our centralized place of consensus building for developers.** This is often called "single source of truth" but this implies there is a clear, singular truth. Nonetheless, everything we do has to go through GitHub to go into production, so we keep the important things close by. This means the core of consensus building happens in [the repository](https://github.com/libscie/ResearchEquals), [the issues](https://github.com/libscie/ResearchEquals.com/issues), [the pull requests](https://github.com/libscie/ResearchEquals.com/pulls), [the projects](https://github.com/libscie/ResearchEquals.com/projects?query=is%3Aopen), and [this wiki](https://github.com/libscie/ResearchEquals.com/wiki). At this time, we opt not to use the discussion forum.
+**GitHub is our centralized place of consensus building for developers.** Everything of relevance has to go through GitHub to go into production. This helps us keep the important things close by. This means the core of consensus building happens in the following places:
+
+* [the repository](https://github.com/libscie/ResearchEquals), 
+* [the issues](https://github.com/libscie/ResearchEquals.com/issues), 
+* [the pull requests](https://github.com/libscie/ResearchEquals.com/pulls), 
+* [the projects](https://github.com/libscie/ResearchEquals.com/projects?query=is%3Aopen), and 
+* [this wiki](https://github.com/libscie/ResearchEquals.com/wiki). 
+ 
+At this time, we opt not to use the discussion forum. This may change in case we need more discussions and decision management.
 
 ## Planning 
 
@@ -18,9 +26,15 @@ gantt
     Consolidate resources on GitHub: 2024-02-01, 29d
     Overview v1 routes: 2024-02-10, 5d
     section Design
+    Set up design guidelines: 2024-02-16, 13d
+    section Development
+    Set up development guidelines: 2024-02-16, 13d
+    Determine technology stack: 2024-02-01, 60d
     section Legal
     Legal review data protection EU-US: 2024-02-11, 18d
     Notify of changes to terms: 2024-12-01, 14d
+    section Migration
+    Migrate production databases: 2025-01-01, 14d
 ```
 
 ## Helpful resources
