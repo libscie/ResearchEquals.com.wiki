@@ -3,7 +3,7 @@ We use a variety of tools and applications to develop, maintain, and deploy Rese
 ## Algolia
 ## AWS
 
-Marked deprecated. Will be replaced by Netlify.
+Marked deprecated. Will be replaced by [Netlify](https://netlify.com).
 
 ## Blitzjs
 
@@ -14,12 +14,12 @@ Marked deprecated. Will be replaced by [RedwoodJS](https://redwoodjs.com/).
 ## Crossref
 ## Flightcontrol
 
-Marked deprecated. Will be replaced by Netlify.
+Marked deprecated. Will be replaced by [Netlify](https://netlify.com).
 
 ## GitHub
 ## Heroku
 
-Marked deprecated. Will be replaced by Netlify.
+Marked deprecated. Will be replaced by [Netlify](https://netlify.com).
 
 ## Hostnet
 
