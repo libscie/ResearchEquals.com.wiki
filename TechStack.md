@@ -2,20 +2,36 @@ We use a variety of tools and applications to develop, maintain, and deploy Rese
 
 ## Algolia
 ## AWS
+
+Marked deprecated. Will be replaced by Netlify.
+
 ## Blitzjs
 
-Marked deprecated. We will be replacing this. 
+Marked deprecated. Will be replaced by [RedwoodJS](https://redwoodjs.com/).
 
 ## Cloudflare DNS
 ## Crisp chat
 ## Crossref
 ## Flightcontrol
+
+Marked deprecated. Will be replaced by Netlify.
+
 ## GitHub
 ## Heroku
+
+Marked deprecated. Will be replaced by Netlify.
+
 ## Hostnet
+
+Marked deprecated. Will be replaced by Cloudflare.
+
 ## Internet Archive
+
 ## ORCID
 ## Postgres
+
+Marked deprecated. Will be replaced by MySQL + [Planetscale](https://planetscale.com).
+
 ## Postmark
 ## Quirrel (self-deployed)
 
@@ -23,5 +39,7 @@ May be replaced with Netlify's [Background](https://docs.netlify.com/functions/b
 
 ## SentryJS (sort of)
 ## Stripe
+
+Marked deprecated. Will be replaced by a Merchant of Record service such as [Lemon Squeezy](https://www.lemonsqueezy.com/pricing) or [Paddle](https://www.paddle.com/).
 ## Uploadcare
 ## Weblate
