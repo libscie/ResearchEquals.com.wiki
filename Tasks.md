@@ -28,6 +28,8 @@ This document is to track to do's throughout the rebuild. We are currently in th
 - Strong search functionality (systematic review + discovery) --> search to collection?
 - versioning modules
 - text editor
+- Add links to any outputs
+- Native support for versioning of modules
 
 ## Comms
 - clear comms strategy
