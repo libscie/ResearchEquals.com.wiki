@@ -1,6 +1,6 @@
 This is **the developer wiki**. For more on how to use ResearchEquals, [visit our knowledge base instead](https://docs.researchequals.com).
 
-This wiki is being **written for version 2 of ResearchEquals**. If you are reading this before our relaunch, some of this might not make sense in the current deployment. If you are looking to develop for version 1, the best point of entry is the [README](../../blob/main/README.md).
+This wiki is being **written for version 2 of ResearchEquals**. If you are reading this before our relaunch, some of this might not make sense in the current deployment. If you are looking to develop for version 1, the best point of entry is the [README](https://github.com/libscie/ResearchEquals.com/blob/main/README.md).
 
 **GitHub is our centralized place of consensus building for developers.** Everything of relevance has to go through GitHub to go into production. This helps us keep the important things close by. This means the core of consensus building happens in the following places:
 
